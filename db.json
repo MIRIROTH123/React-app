@@ -1,0 +1,426 @@
+{
+  "users": [
+    {
+      "id": "10",
+      "email": "admin@example.com",
+      "password": "1111",
+      "isAdmin": true
+    },
+    {
+      "id": "e89f",
+      "email": "user12345@example.com",
+      "password": "NewPass1!@",
+      "isAdmin": false
+    },
+    {
+      "id": "9be4",
+      "email": "example.user2@mail.com",
+      "password": "SecureP@ss2",
+      "isAdmin": false
+    },
+    {
+      "id": "39d1",
+      "email": "random.person3@test.com",
+      "password": "AnotherP4ss#",
+      "isAdmin": false
+    },
+    {
+      "id": "9593",
+      "email": "member4567@example.net",
+      "password": "DiffPass_5$",
+      "isAdmin": false
+    },
+    {
+      "id": "7ceb",
+      "email": "client7890@domain.org",
+      "password": "MyNewPass6%",
+      "isAdmin": false
+    },
+    {
+      "id": "1b89",
+      "email": "visitor111@mailservice.com",
+      "password": "PassWord7&",
+      "isAdmin": false
+    },
+    {
+      "id": "2508",
+      "email": "guestuser22@provider.com",
+      "password": "GuestPass8*",
+      "isAdmin": false
+    },
+    {
+      "id": "f091",
+      "email": "userx9x9@randommail.com",
+      "password": "UniqueP9ss!",
+      "isAdmin": false
+    },
+    {
+      "id": "4ce1",
+      "email": "someone@example.org",
+      "password": "Password10#",
+      "isAdmin": false
+    },
+    {
+      "id": "1d10",
+      "email": "shany6881@gmail.com",
+      "password": "Ss123456!",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "id": "6",
+      "name": "רובוט צעצוע מתכתי",
+      "category": "רובוטים",
+      "price": 160,
+      "image": "https://cdn.pixabay.com/photo/2017/01/31/21/23/robot-2021248_1280.jpg"
+    },
+    {
+      "id": "1",
+      "name": "בובה מדברת",
+      "category": "בובות",
+      "price": 580,
+      "image": "https://cdn.pixabay.com/photo/2016/03/27/21/41/doll-1285031_1280.jpg"
+    },
+    {
+      "id": "2",
+      "name": "רכבת עץ",
+      "category": "משחקי עץ",
+      "price": 210,
+      "image": "https://cdn.pixabay.com/photo/2014/12/21/23/29/train-575187_1280.jpg"
+    },
+    {
+      "id": "4",
+      "name": "משאית צעצוע",
+      "category": "רכבי משחק",
+      "price": 120,
+      "image": "https://cdn.pixabay.com/photo/2018/09/04/18/23/toy-3654270_1280.jpg"
+    },
+    {
+      "id": "5",
+      "name": "כדורגל צעצוע",
+      "category": "כדורים",
+      "price": 100,
+      "image": "https://cdn.pixabay.com/photo/2014/04/03/10/55/football-310955_1280.jpg"
+    },
+    {
+      "id": "26",
+      "name": "משחק בנייה מגנטים",
+      "category": "משחקי חשיבה",
+      "price": 120,
+      "image": "https://cdn.pixabay.com/photo/2018/07/01/21/03/toy-3504346_1280.jpg"
+    },
+    {
+      "id": "8",
+      "name": "משחק לוח משפחתי",
+      "category": "משחקי קופסה",
+      "price": 200,
+      "image": "https://cdn.pixabay.com/photo/2017/12/23/19/20/chess-3030312_1280.jpg"
+    },
+    {
+      "id": "9",
+      "name": "מסלול מכוניות",
+      "category": "רכבי משחק",
+      "price": 150,
+      "image": "https://cdn.pixabay.com/photo/2018/11/14/19/35/cars-3819676_1280.jpg"
+    },
+    {
+      "id": "10",
+      "name": "בובת חיות מחמד",
+      "category": "בובות",
+      "price": 120,
+      "image": "https://cdn.pixabay.com/photo/2016/10/18/21/23/toy-1750196_1280.jpg"
+    },
+    {
+      "id": "11",
+      "name": "קוביות צבעוניות",
+      "category": "משחקי עץ",
+      "price": 100,
+      "image": "https://cdn.pixabay.com/photo/2017/01/21/16/11/wood-1994824_1280.jpg"
+    },
+    {
+      "id": "12",
+      "name": "טדי דוב פרוותי",
+      "category": "בובות",
+      "price": 140,
+      "image": "https://cdn.pixabay.com/photo/2017/09/05/19/31/teddy-bear-2719316_1280.jpg"
+    },
+    {
+      "id": "13",
+      "name": "משחק בנייה מפלסטיק",
+      "category": "משחקי חשיבה",
+      "price": 350,
+      "image": "https://cdn.pixabay.com/photo/2018/07/19/18/50/building-blocks-3541398_1280.jpg"
+    },
+    {
+      "id": "14",
+      "name": "טניס שולחן צעצוע",
+      "category": "משחקי ספורט",
+      "price": 220,
+      "image": "https://cdn.pixabay.com/photo/2016/12/04/22/05/ping-pong-1885580_1280.jpg"
+    },
+    {
+      "id": "15",
+      "name": "משחק זיכרון",
+      "category": "משחקי חשיבה",
+      "price": 130,
+      "image": "https://cdn.pixabay.com/photo/2016/04/20/17/15/memory-1346384_1280.jpg"
+    },
+    {
+      "id": "16",
+      "name": "משחק כדורסל שולחני",
+      "category": "משחקי ספורט",
+      "price": 450,
+      "image": "https://cdn.pixabay.com/photo/2018/03/15/20/04/basketball-3229301_1280.jpg"
+    },
+    {
+      "id": "17",
+      "name": "בובת פרפר",
+      "category": "בובות",
+      "price": 380,
+      "image": "https://cdn.pixabay.com/photo/2018/01/29/10/42/toy-3119839_1280.jpg"
+    },
+    {
+      "id": "18",
+      "name": "רכב מרוץ מהיר",
+      "category": "רכבי משחק",
+      "price": 180,
+      "image": "https://cdn.pixabay.com/photo/2017/03/14/14/44/toy-2148767_1280.jpg"
+    },
+    {
+      "id": "20",
+      "name": "מטוס צעצוע",
+      "category": "רכבי משחק",
+      "price": 810,
+      "image": "https://cdn.pixabay.com/photo/2014/05/01/18/16/plane-336027_1280.jpg"
+    },
+    {
+      "id": "21",
+      "name": "משחק דמקה",
+      "category": "משחקי קופסה",
+      "price": 240,
+      "image": "https://cdn.pixabay.com/photo/2018/04/14/17/54/checkers-3318404_1280.jpg"
+    },
+    {
+      "id": "22",
+      "name": "משאית כיבוי",
+      "category": "רכבי משחק",
+      "price": 880,
+      "image": "https://cdn.pixabay.com/photo/2017/01/06/18/01/fire-truck-1950717_1280.jpg"
+    },
+    {
+      "id": "24",
+      "name": "בובת נסיכה",
+      "category": "בובות",
+      "price": 440,
+      "image": "https://cdn.pixabay.com/photo/2016/03/27/22/18/doll-1285667_1280.jpg"
+    },
+    {
+      "id": "25",
+      "name": "משחק לוח אסטרטגי",
+      "category": "משחקי קופסה",
+      "price": 300,
+      "image": "https://cdn.pixabay.com/photo/2017/01/17/14/02/board-game-1983147_1280.jpg"
+    },
+    {
+      "id": "267d",
+      "name": "כדורגל מיני",
+      "category": "כדורים",
+      "price": 810,
+      "image": "https://cdn.pixabay.com/photo/2015/09/18/19/49/football-949775_1280.jpg"
+    },
+    {
+      "id": "00f8",
+      "name": "משחק הרכבה מגנטי",
+      "category": "משחקי חשיבה",
+      "price": 330,
+      "image": "https://cdn.pixabay.com/photo/2018/07/05/10/33/magnetic-toys-3518103_1280.jpg"
+    },
+    {
+      "id": "0a49",
+      "name": "משחק קלפים",
+      "category": "משחקי קופסה",
+      "price": 100,
+      "image": "https://cdn.pixabay.com/photo/2016/01/29/02/31/cards-1162993_1280.jpg"
+    },
+    {
+      "id": "8fe1",
+      "name": "משחק קוביות לוח",
+      "category": "משחקי קופסה",
+      "price": 770,
+      "image": "https://cdn.pixabay.com/photo/2014/12/21/23/35/board-game-575221_1280.jpg"
+    },
+    {
+      "id": "7e9c",
+      "name": "בובת דינוזאור",
+      "category": "בובות",
+      "price": 990,
+      "image": "https://cdn.pixabay.com/photo/2015/06/01/00/44/dinosaur-792592_1280.jpg"
+    },
+    {
+      "id": "80fa",
+      "name": "קופסת כלי נגינה לילדים",
+      "category": "כלי נגינה",
+      "price": 840,
+      "image": "https://cdn.pixabay.com/photo/2017/07/31/20/57/drum-2559781_1280.jpg"
+    }
+  ],
+  "reviews": [
+    {
+      "productId": "6",
+      "rating": 4.5,
+      "userId": "user2",
+      "id": "6429"
+    },
+    {
+      "productId": "1",
+      "rating": 4,
+      "userId": "user1",
+      "id": "5668"
+    },
+    {
+      "productId": null,
+      "rating": 3.8,
+      "userId": "user3",
+      "id": "b507"
+    },
+    {
+      "id": "81b1",
+      "productId": "1",
+      "userId": "user2",
+      "rating": 5
+    },
+    {
+      "id": "0982",
+      "productId": "2",
+      "userId": "user2",
+      "rating": 5
+    },
+    {
+      "id": "d490",
+      "productId": "9",
+      "userId": "user2",
+      "rating": 4
+    },
+    {
+      "id": "4b09",
+      "productId": "6",
+      "userId": "user4",
+      "rating": 2
+    },
+    {
+      "id": "1e1e",
+      "productId": "8",
+      "userId": "user4",
+      "rating": 3
+    },
+    {
+      "id": "313a",
+      "productId": "2",
+      "userId": "user4",
+      "rating": 1
+    },
+    {
+      "id": "63eb",
+      "productId": "1",
+      "userId": "user4",
+      "rating": 3
+    },
+    {
+      "id": "fb37",
+      "productId": "10",
+      "userId": "user4",
+      "rating": 5
+    },
+    {
+      "id": "2cd8",
+      "productId": "13",
+      "userId": "user4",
+      "rating": 3
+    },
+    {
+      "id": "fc3f",
+      "productId": "22",
+      "userId": "user4",
+      "rating": 2
+    },
+    {
+      "id": "1b2b",
+      "productId": "5",
+      "userId": "user4",
+      "rating": 4
+    },
+    {
+      "id": "2d3e",
+      "productId": "4",
+      "userId": "user4",
+      "rating": 4
+    },
+    {
+      "id": "c715",
+      "productId": "25",
+      "userId": "user4",
+      "rating": 5
+    },
+    {
+      "id": "e76f",
+      "productId": "26",
+      "userId": "user1",
+      "rating": 4
+    },
+    {
+      "id": "40cc",
+      "productId": "4",
+      "userId": "user1",
+      "rating": 3
+    },
+    {
+      "id": "fa25",
+      "productId": "25",
+      "userId": "user2",
+      "rating": 4
+    },
+    {
+      "id": "c6b7",
+      "productId": "24",
+      "userId": "user1",
+      "rating": 3
+    },
+    {
+      "id": "c24c",
+      "productId": "267d",
+      "userId": "user1",
+      "rating": 2
+    },
+    {
+      "id": "5da5",
+      "productId": "1",
+      "userId": "user5",
+      "rating": 3
+    },
+    {
+      "id": "1499",
+      "productId": "6",
+      "userId": "user5",
+      "rating": 5
+    },
+    {
+      "id": "d8a0",
+      "productId": "2",
+      "userId": "user1",
+      "rating": 4
+    },
+    {
+      "id": "1602",
+      "productId": null,
+      "userId": "user2",
+      "rating": 2
+    },
+    {
+      "id": "c98f",
+      "productId": "11",
+      "userId": "user1",
+      "rating": 5
+    }
+  ]
+}
